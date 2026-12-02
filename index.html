@@ -54,6 +54,12 @@ body.exam-mode .btn.o{background:#fff;color:#244a70;border-color:#cad4df}
 .exam-setup-head h2{margin:5px 0;font-size:1.35rem}
 .exam-setup-head p{margin:0;color:#66758a;font-size:.88rem}
 .exam-config-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.exam-sections{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.exam-section-config{padding:14px;border:1px solid #d6dee8;border-radius:9px;background:#f8fafc}
+.exam-section-config h3{margin:0 0 10px;color:#294661;font-size:.95rem}
+.exam-section-config .exam-field+.exam-field{margin-top:10px}
+.exam-config-total{margin:14px 0 0;color:#52647a;font-size:.8rem}
+.exam-config-total strong{color:#244a70}
 .exam-field{display:grid;gap:7px;color:#34465d;font-size:.85rem;font-weight:600}
 .exam-field small{color:#78879a;font-size:.75rem;font-weight:400}
 .exam-field input{width:100%;min-height:44px;padding:9px 12px;border:1px solid #cbd5e1;border-radius:7px;background:#fff;color:#1e293b;font:inherit}
@@ -90,30 +96,36 @@ body.exam-mode .btn.o{background:#fff;color:#244a70;border-color:#cad4df}
 .exam-option input{flex:none;margin:5px 0 0;accent-color:#315a83}
 .exam-option b{display:grid;width:26px;height:26px;flex:none;place-items:center;border:1px solid #d0d9e3;border-radius:6px;color:#60748a;font-size:.78rem}
 .exam-option.selected b{border-color:#315a83;background:#315a83;color:#fff}
-.exam-short-label{display:block;margin:0 0 7px;color:#34465d;font-size:.84rem;font-weight:600}
-.exam-short-answer{display:block;width:100%;min-height:112px;padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#1e293b;font:inherit;line-height:1.5;resize:vertical}
-.exam-short-answer:focus-visible{outline:3px solid #244a7029;border-color:#244a70}
-.exam-short-hint{margin:7px 0 0;color:#6b7b8f;font-size:.75rem}
 .exam-actions{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid #e6eaf0}
 .exam-btn{min-height:38px;padding:8px 12px;border:1px solid #cbd5e1;border-radius:7px;background:#fff;color:#354b65;font-size:.82rem;font-weight:600}
 .exam-btn:hover:not(:disabled){border-color:#66819f;background:#f7f9fb}
 .exam-btn:disabled{opacity:.45}
 .exam-btn.primary{border-color:#244a70;background:#244a70;color:#fff}
-.exam-btn.marked{border-color:#b78a43;background:#fff8e9;color:#735316}
+.exam-btn.marked{border-color:#8b5cf6;background:#f1eafe;color:#6536c7}
 .exam-sidebar{display:grid;gap:14px}
 .exam-side-card{padding:17px}
 .exam-side-card h2{margin:0 0 4px;color:#223a56;font-size:1rem}
 .exam-side-card>p{margin:0 0 14px;color:#6b7b8f;font-size:.75rem}
 .exam-palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.exam-palette-section{grid-column:1/-1;margin-top:5px;color:#62738a;font-size:.7rem;font-weight:700}
 .exam-palette-item{aspect-ratio:1;border:1px solid #d3dce6;border-radius:6px;background:#fff;color:#42546a;font-size:.78rem;font-weight:600}
-.exam-palette-item.answered{border-color:#47765b;background:#eaf4ed;color:#2e6541}
-.exam-palette-item.review{border-color:#bd9044;background:#fff4dc;color:#785918}
+.exam-palette-item.answered{border-color:#22a451;background:#e1f5e8;color:#176b36}
+.exam-palette-item.unanswered{border-color:#d94b4b;background:#fff0f0;color:#a52d2d}
+.exam-palette-item.review{border-color:#8b5cf6;background:#8b5cf6;color:#fff}
 .exam-palette-item.current{outline:2px solid #284e73;outline-offset:1px}
 .exam-legend{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:15px;color:#617187;font-size:.68rem}
 .exam-legend span{display:flex;align-items:center;gap:6px}
 .exam-legend i{width:10px;height:10px;border:1px solid #ccd5df;border-radius:3px;background:#fff}
-.exam-legend .legend-answered{border-color:#47765b;background:#eaf4ed}
-.exam-legend .legend-review{border-color:#bd9044;background:#fff4dc}
+.exam-legend .legend-answered{border-color:#22a451;background:#e1f5e8}
+.exam-legend .legend-review{border-color:#8b5cf6;background:#8b5cf6}
+.exam-legend .legend-unanswered{border-color:#d94b4b;background:#fff0f0}
+.exam-section-label{padding:3px 8px;border-radius:5px;background:#f1eafe;color:#6536c7;font-weight:700}
+.exam-calculator{padding:14px;border:1px solid #d7dfe8;border-radius:10px;background:#fff;box-shadow:0 6px 20px #15243b0a}
+.exam-calculator h2{margin:0 0 10px;color:#223a56;font-size:1rem}
+.exam-calculator-display{width:100%;height:42px;margin-bottom:9px;padding:8px 10px;border:1px solid #cbd5e1;border-radius:7px;background:#f8fafc;color:#1f4267;text-align:right;font:600 1.15rem "Space Grotesk";font-variant-numeric:tabular-nums}
+.exam-calculator-keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.exam-calculator-keys button{min-height:37px;border:1px solid #d7dfe8;border-radius:6px;background:#f8fafc;color:#354b65;font-weight:600}
+.exam-calculator-keys button:hover{background:#edf4fa}
 .exam-note{padding:13px 15px;border:1px solid #e4e9ef;border-radius:8px;background:#f8fafc;color:#64748a;font-size:.75rem;line-height:1.6}
 .exam-note strong{display:block;margin-bottom:3px;color:#3b4e65}
 .exam-submit{width:100%;min-height:44px;border:0;border-radius:7px;background:#244a70;color:#fff;font:600 .85rem Inter,system-ui,sans-serif}
@@ -144,6 +156,7 @@ body.exam-mode .btn.o{background:#fff;color:#244a70;border-color:#cad4df}
 .exam-review-explanation strong{color:#293d57}
 .exam-result-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid #e6eaf0}
 @media(max-width:820px){.exam-workspace{grid-template-columns:1fr}.exam-sidebar{grid-template-columns:1fr 1fr}.exam-submit{grid-column:1/-1}}
+@media(max-width:700px){.exam-sections{grid-template-columns:1fr}}
 @media(max-width:600px){body.exam-mode .w{padding:14px 12px 36px}.exam-setup{padding:18px}.exam-config-grid{grid-template-columns:1fr}.exam-header{flex-direction:column;align-items:stretch;padding:14px}.exam-header-actions{justify-content:space-between}.exam-identity{gap:9px}.exam-identity span{font-size:.84rem}.exam-identity strong{font-size:.58rem}.exam-clock{min-width:105px;padding:7px}.exam-clock strong{font-size:1.35rem}.exam-session-meta{flex-direction:column}.exam-paper{padding:17px}.exam-sidebar{grid-template-columns:1fr}.exam-submit{grid-column:auto}.exam-actions{flex-wrap:wrap}.exam-result{margin:24px auto;padding:20px 15px}.exam-result-stats{gap:7px}.exam-result-stat{padding:12px 7px}.exam-result-stat strong{font-size:1.1rem}.exam-review-item{padding:13px}.exam-review-answers{grid-template-columns:1fr}.exam-result-actions{flex-wrap:wrap}.exam-result-actions .exam-btn{flex:1}}
 .portfolio-footer{position:relative;isolation:isolate;overflow:hidden;margin-top:44px;padding:64px max(16px,calc((100vw - 1000px)/2)) 20px;border-top:1px solid var(--bd);background:linear-gradient(180deg,#0d0e1c 0%,#090b16 100%);color:#eef}
 .portfolio-footer:before{content:"";position:absolute;z-index:-1;inset:-40% -10%;pointer-events:none;background:radial-gradient(ellipse at 18% 20%,#8b5cf622,transparent 34%),radial-gradient(ellipse at 82% 70%,#22d3ee16,transparent 32%);background-size:140% 140%;animation:footer-glow 18s ease-in-out infinite alternate}
@@ -250,7 +263,7 @@ const sfx={ok:()=>{beep(660);setTimeout(()=>beep(880),90)},no:()=>beep(150,.3,"s
 function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
 function go(p){clearInterval(G&&G.iv);document.body.classList.remove("exam-mode");document.querySelector("#portfolio-footer").hidden=p!=="home";document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.dataset.p===p));({home,arena,lb,me})[p]();scrollTo(0,0)}
 document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>go(t.dataset.p));
-let G=null,sel={t:-1,d:-1,m:"classic",examMinutes:30,examQuestions:20};
+let G=null,sel={t:-1,d:-1,m:"classic",examMinutes:30,examQuestions:20,examSections:null};
 function tick(){const k=new Date().toDateString();if(P.last!==k){const y=new Date(Date.now()-864e5).toDateString();P.streak=P.last===y?P.streak+1:1;P.last=k;save()}}
 function home(){const L=lvl();app.innerHTML=`
 <div class="hero"><h1>YOUR KNOWLEDGE.<br>YOUR ARENA.</h1><p>Challenge your mind, defeat knowledge bosses, and become the ultimate quiz champion. ${D.length} real Data Structures questions loaded.</p><button class="btn" onclick="go('arena')">Start Playing</button> <button class="btn o" onclick="go('arena')">Explore Quizzes</button></div>
@@ -258,32 +271,49 @@ function home(){const L=lvl();app.innerHTML=`
 <h2 style="margin:24px 0 10px">Game Modes</h2><div class="g g2">${[["classic","📝","Classic","10 questions, 20s each"],["survival","💀","Survival","One mistake ends the run"],["time","⏱️","Time Attack","As many as you can in 60s"],["boss","👹","Boss Battle","Defeat the topic boss"],["daily","📅","Daily Challenge","Same 5 questions for today"],["exam","📝","Exam Mode","Set your paper size and time limit"]].map(m=>`<button class="tile" onclick="sel.m='${m[0]}';go('arena')"><span class="ic">${m[1]}</span><h3>${m[2]}</h3><small>${m[3]}</small></button>`).join("")}
 <button class="tile" disabled><span class="ic">⚡</span><h3>1v1 · Team · Private Room</h3><small>Needs the Socket.IO server (Stage 4), not included yet</small></button></div>
 <h2 style="margin:24px 0 10px">Topics</h2><div class="g g2">${TP.map((t,i)=>`<button class="tile" onclick="sel.t=${i};go('arena')"><span class="ic">${IC[i]}</span><h3>${t}</h3><small>${D.filter(q=>q[0]===i).length} questions · Boss: ${BN[i]}</small></button>`).join("")}</div>`}
+function ensureExamSections(available){
+ if(!sel.examSections)sel.examSections=[{name:"A",count:5,marks:1},{name:"B",count:5,marks:1},{name:"C",count:10,marks:1}];
+ let excess=sel.examSections.reduce((sum,section)=>sum+section.count,0)-available;
+ for(let i=sel.examSections.length-1;i>=0&&excess>0;i--){const reduction=Math.min(excess,sel.examSections[i].count);sel.examSections[i].count-=reduction;excess-=reduction}
+ sel.examQuestions=sel.examSections.reduce((sum,section)=>sum+section.count,0);
+}
+function updateExamSection(index,field,value){if(!sel.examSections||!sel.examSections[index])return;sel.examSections[index][field]=Number(value);sel.examQuestions=sel.examSections.reduce((sum,section)=>sum+section.count,0);updateExamTotal()}
+function updateExamTotal(){
+ const questions=sel.examSections.reduce((sum,section)=>sum+section.count,0),marks=sel.examSections.reduce((sum,section)=>sum+section.count*section.marks,0),count=$("#exam-total-questions"),total=$("#exam-total-marks");
+ if(count)count.textContent=questions;if(total)total.textContent=marks
+}
 function arena(){
  const n=D.filter(q=>(sel.t<0||q[0]===sel.t)&&(sel.d<0||q[4]===sel.d)).length;
  document.body.classList.toggle("exam-mode",sel.m==="exam");
- if(sel.m==="exam"&&n>0&&(!Number.isInteger(sel.examQuestions)||sel.examQuestions<1||sel.examQuestions>n))sel.examQuestions=Math.min(20,n);
+ if(sel.m==="exam")ensureExamSections(n);
  app.innerHTML=`<h2>Arena</h2><p style="color:var(--mu)">Pick a mode, topic and difficulty.</p>
 <h3>Mode</h3><div class="g g4" style="margin:8px 0 16px">${[["classic","📝 Classic"],["survival","💀 Survival"],["time","⏱️ Time Attack"],["boss","👹 Boss Battle"],["daily","📅 Daily"],["exam","📝 Exam Mode"]].map(m=>`<button class="tile ${sel.m===m[0]?"on":""}" onclick="sel.m='${m[0]}';arena()">${m[1]}</button>`).join("")}</div>
 ${sel.m==="exam"?`<section class="exam-setup" aria-labelledby="exam-setup-title">
- <div class="exam-setup-head"><div><span class="exam-kicker">EXAM SETTINGS</span><h2 id="exam-setup-title">Set up your exam</h2><p>Choose a time limit and question count. The timer starts when you begin.</p></div></div>
+ <div class="exam-setup-head"><div><span class="exam-kicker">EXAM SETTINGS</span><h2 id="exam-setup-title">Set up your exam</h2><p>Choose questions and marks for each section. The timer starts when you begin.</p></div></div>
  <div class="exam-config-grid">
   <label class="exam-field" for="exam-minutes">Time limit <small>Minutes (1–180)</small><input id="exam-minutes" type="number" min="1" max="180" step="1" value="${sel.examMinutes}" inputmode="numeric" onchange="sel.examMinutes=Number(this.value)"></label>
-  <label class="exam-field" for="exam-questions">Number of questions <small>${n?`Choose between 1 and ${n} available`:"No questions available"}</small><input id="exam-questions" type="number" min="1" max="${n}" step="1" value="${n?Math.min(sel.examQuestions,n):1}" inputmode="numeric" onchange="sel.examQuestions=Number(this.value)" ${n?"":"disabled"}></label>
  </div>
- <div class="exam-guidance"><strong>Instructions</strong><ul><li>Read each question carefully. The exam includes multiple choice, true/false, and short-answer questions.</li><li>You can move between questions and change answers before submitting.</li><li>Unanswered questions count as incorrect; the exam submits automatically when time expires.</li></ul></div>
- <div class="exam-setup-actions"><p>${n?`${n} questions available with the selected filters.`:"No questions match these filters. Choose a different topic or difficulty."}</p><button class="btn" onclick="startExam()" ${n?"":"disabled"}>Start exam</button></div>
+ <div class="exam-sections" aria-label="Configure exam sections">${sel.examSections.map((section,i)=>`<section class="exam-section-config" aria-labelledby="exam-section-${i}"><h3 id="exam-section-${i}">Section ${section.name}</h3><label class="exam-field" for="exam-section-count-${i}">Questions <small>0–${n} from the quiz bank</small><input id="exam-section-count-${i}" type="number" min="0" max="${n}" step="1" value="${section.count}" inputmode="numeric" onchange="updateExamSection(${i},'count',this.value)" ${n?"":"disabled"}></label><label class="exam-field" for="exam-section-marks-${i}">Marks per question <small>1–100 marks</small><input id="exam-section-marks-${i}" type="number" min="1" max="100" step="1" value="${section.marks}" inputmode="numeric" onchange="updateExamSection(${i},'marks',this.value)"></label></section>`).join("")}</div>
+ <p class="exam-config-total">Selected: <strong id="exam-total-questions">${sel.examQuestions}</strong> questions · Total: <strong id="exam-total-marks">${sel.examSections.reduce((sum,section)=>sum+section.count*section.marks,0)}</strong> marks · ${n} questions available</p>
+ <div class="exam-guidance"><strong>Instructions</strong><ul><li>Each question is a quiz with multiple-choice answers. Select one answer.</li><li>You can move between questions and change answers before submitting.</li><li>Unanswered questions count as incorrect; the exam submits automatically when time expires.</li></ul></div>
+ <div class="exam-setup-actions"><p>${n?"Questions are selected randomly from the existing quiz bank.":"No questions match these filters. Choose a different topic or difficulty."}</p><button class="btn" onclick="startExam()" ${n?"":"disabled"}>Start exam</button></div>
 </section>`:""}
 <h3>Topic</h3><div class="g g4" style="margin:8px 0 16px"><button class="tile ${sel.t<0?"on":""}" onclick="sel.t=-1;arena()">🌐 All</button>${TP.map((t,i)=>`<button class="tile ${sel.t===i?"on":""}" onclick="sel.t=${i};arena()">${IC[i]} ${t}</button>`).join("")}</div>
 <h3>Difficulty</h3><div class="g g4" style="margin:8px 0 16px"><button class="tile ${sel.d<0?"on":""}" onclick="sel.d=-1;arena()">Any</button>${DF.map((t,i)=>`<button class="tile ${sel.d===i?"on":""}" onclick="sel.d=${i};arena()">${t}</button>`).join("")}</div>
 <p>${sel.m==="daily"?"Daily ignores filters.":n+" questions match."}</p>${sel.m==="exam"?"":`<button class="btn" ${n<4&&sel.m!=="daily"?"disabled":""} onclick="play()">Start ${sel.m}</button>`}`}
 function seeded(a,s){a=a.slice();for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=s/233280*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
 function startExam(){
- const timeInput=$("#exam-minutes"),countInput=$("#exam-questions");
- const minutes=Number(timeInput.value),count=Number(countInput.value);
+ const timeInput=$("#exam-minutes"),minutes=Number(timeInput.value);
  const pool=D.filter(q=>(sel.t<0||q[0]===sel.t)&&(sel.d<0||q[4]===sel.d));
  if(!Number.isInteger(minutes)||minutes<1||minutes>180){toast("Set an exam time between 1 and 180 minutes.");timeInput.focus();return}
  if(!pool.length){toast("No questions match these filters. Choose a different topic or difficulty.");return}
- if(!Number.isInteger(count)||count<1||count>pool.length){toast(`Choose between 1 and ${pool.length} questions.`);countInput.focus();return}
+ for(let i=0;i<sel.examSections.length;i++){
+  const section=sel.examSections[i],countInput=$(`#exam-section-count-${i}`),marksInput=$(`#exam-section-marks-${i}`);
+  if(!Number.isInteger(section.count)||section.count<0||section.count>pool.length){toast(`Set a whole number of questions for Section ${section.name}, between 0 and ${pool.length}.`);countInput.focus();return}
+  if(!Number.isInteger(section.marks)||section.marks<1||section.marks>100){toast(`Set marks per question for Section ${section.name}, between 1 and 100.`);marksInput.focus();return}
+ }
+ const count=sel.examSections.reduce((sum,section)=>sum+section.count,0);
+ if(count<1||count>pool.length){toast(`Choose between 1 and ${pool.length} questions across Sections A, B and C.`);return}
  sel.examMinutes=minutes;sel.examQuestions=count;play()
 }
 const EXAM_TOPIC_EXPLANATIONS=[
@@ -296,42 +326,26 @@ const EXAM_TOPIC_EXPLANATIONS=[
  "Linked-list behavior depends on traversing and updating links between nodes."
 ];
 function examRationale(topic,answer){return `“${answer}” is correct. ${EXAM_TOPIC_EXPLANATIONS[topic]||"It matches the definition or condition asked about."}`}
-function normalizeExamText(value){return value.toLowerCase().replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ")}
-function makeExamQuestion(raw,index){
+function makeExamQuestion(raw){
  const [topic,prompt,options,correctIndex,difficulty]=raw,correct=options[correctIndex],rationale=examRationale(topic,correct);
- if(index%3===1){
-  const statementIsTrue=Math.random()<.5,claim=statementIsTrue?correct:options.find((_,i)=>i!==correctIndex);
-  return{type:"truefalse",q:`The correct answer to “${prompt}” is “${claim}.”`,answer:statementIsTrue,answerText:statementIsTrue?"True":"False",explanation:statementIsTrue?`The statement is true: “${correct}” answers the referenced question. ${EXAM_TOPIC_EXPLANATIONS[topic]||""}`:`The statement is false. The correct answer is “${correct},” not “${claim}.” ${EXAM_TOPIC_EXPLANATIONS[topic]||""}`,topic,d:difficulty};
- }
- if(index%3===2)return{type:"short",q:prompt,accepted:[normalizeExamText(correct)],answerText:correct,explanation:rationale,topic,d:difficulty};
- return{type:"multiple",q:prompt,o:sh(options.map((text,i)=>({t:text,c:i===correctIndex}))),answerText:correct,explanation:rationale,topic,d:difficulty};
+ return{q:prompt,o:sh(options.map((text,i)=>({t:text,c:i===correctIndex}))),answerText:correct,explanation:rationale,topic,d:difficulty};
 }
 function hasExamAnswer(answer){return answer!==null&&answer!==undefined&&(typeof answer!=="string"||answer.trim()!=="")}
 function isExamCorrect(question,answer){
  if(!hasExamAnswer(answer))return false;
- if(question.type==="multiple")return !!(question.o[answer]&&question.o[answer].c);
- if(question.type==="truefalse")return answer===question.answer;
- return question.accepted.includes(normalizeExamText(answer));
+ return Number.isInteger(answer)&&!!(question.o[answer]&&question.o[answer].c);
 }
 function examAnswerText(question,answer){
  if(!hasExamAnswer(answer))return"Not answered";
- if(question.type==="multiple")return question.o[answer]?question.o[answer].t:"Invalid answer";
- if(question.type==="truefalse")return answer?"True":"False";
- return answer.trim();
-}
-function updateShortAnswer(value){
- if(!G||G.m!=="exam"||G.done===2||G.qs[G.i].type!=="short")return;
- G.examAnswers[G.i]=value;
- const button=document.querySelectorAll(".exam-palette-item")[G.i],answered=hasExamAnswer(value);
- if(button){button.classList.toggle("answered",answered);button.setAttribute("aria-label",`Question ${G.i+1}, ${answered?"answered":"not answered"}${G.examReview[G.i]?", marked for review":""}`)}
+ return question.o[answer]?question.o[answer].t:"Invalid answer";
 }
 function play(){document.querySelector("#portfolio-footer").hidden=true;tick();let pool=D.filter(q=>(sel.t<0||q[0]===sel.t)&&(sel.d<0||q[4]===sel.d)),m=sel.m,qs;
  if(m==="daily"){const d=new Date();qs=seeded(D,d.getFullYear()*372+d.getMonth()*31+d.getDate()).slice(0,5)}
  else if(m==="boss"){const t=sel.t<0?(Math.random()*7|0):sel.t;sel.t=t;qs=sh(D.filter(q=>q[0]===t)).sort((a,b)=>a[4]-b[4]).slice(0,12)}
- else if(m==="exam")qs=sh(pool).slice(0,sel.examQuestions);
+ else if(m==="exam"){const picked=sh(pool).slice(0,sel.examQuestions);let cursor=0;qs=sel.examSections.flatMap(section=>picked.slice(cursor,cursor+=section.count).map(question=>({question,section:section.name,marks:section.marks})))}
  else qs=sh(pool).slice(0,m==="classic"?10:m==="time"?60:60);
  const examSeconds=m==="exam"?sel.examMinutes*60:0;
- G={m,qs:qs.map((q,i)=>m==="exam"?makeExamQuestion(q,i):{q:q[1],o:sh(q[2].map((t,k)=>({t,c:k===q[3]}))),d:q[4]}),i:0,sc:0,cb:0,mc:0,cor:0,ans:0,hp:100,bh:100,pu:{f:1,t:1,x:1,s:1,h:1},dx:0,arm:0,t:20,tt:60,done:0,xp:0,streak:0,examSeconds,examDeadline:m==="exam"?Date.now()+examSeconds*1000:0,examAnswers:m==="exam"?Array(qs.length).fill(null):[],examReview:m==="exam"?Array(qs.length).fill(false):[],examTimedOut:false,attempted:0};
+ G={m,qs:qs.map(entry=>{if(m!=="exam")return{q:entry[1],o:sh(entry[2].map((t,k)=>({t,c:k===entry[3]}))),d:entry[4]};return{...makeExamQuestion(entry.question),section:entry.section,marks:entry.marks}}),i:0,sc:0,cb:0,mc:0,cor:0,ans:0,hp:100,bh:100,pu:{f:1,t:1,x:1,s:1,h:1},dx:0,arm:0,t:20,tt:60,done:0,xp:0,streak:0,examSeconds,examDeadline:m==="exam"?Date.now()+examSeconds*1000:0,examAnswers:m==="exam"?Array(qs.length).fill(null):[],examReview:m==="exam"?Array(qs.length).fill(false):[],examVisited:m==="exam"?Array(qs.length).fill(false):[],examTimedOut:false,attempted:0,examCalculatorOpen:false,calcValue:"0",calcStored:null,calcOperator:null,calcNewInput:true};
  show();if(m==="exam")requestAnimationFrame(()=>window.scrollTo({top:0,behavior:"instant"}));G.iv=setInterval(()=>{if(G.done)return;if(G.m==="exam"){G.examSeconds=Math.max(0,Math.ceil((G.examDeadline-Date.now())/1000));hud();if(G.examSeconds===0)submitExam(true);return}if(G.m==="time"){G.tt--;if(G.tt<=0)return end();}else{G.t--;if(G.t<=3&&G.t>0)sfx.tick();if(G.t<=0)pick(-1)}hud()},1000)}
 function hud(){if(G.m==="exam"){const clock=$("#exam-timer"),panel=$("#exam-clock");if(!clock)return;const s=G.examSeconds;clock.textContent=`${String(Math.floor(s/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;panel.classList.toggle("urgent",s<=60);return}const e=$("#hud");if(!e)return;e.innerHTML=`<span class="pill">⭐ ${G.sc}</span><span class="pill">🔥 x${G.cb}</span>${G.m==="survival"?`<span class="pill">Streak ${G.streak}</span>`:""}${G.m==="boss"?"":`<span class="pill">Q ${G.i+1}${G.m==="time"?"":"/"+G.qs.length}</span>`}<span class="pill" style="color:${(G.m==="time"?G.tt:G.t)<=5?"var(--er)":"var(--cy)"}">⏱ ${G.m==="time"?G.tt:G.t}s</span>`}
 function show(){if(G.m==="exam"){showExam();return}const q=G.qs[G.i];G.done=0;G.t=20;G.pk=0;
@@ -343,28 +357,25 @@ function show(){if(G.m==="exam"){showExam();return}const q=G.qs[G.i];G.done=0;G.
  <div id="fb"></div><div style="text-align:right;margin-top:12px"><button class="btn" id="nx" style="display:none">Next →</button></div></div>`;
  hud();document.querySelectorAll(".op").forEach(b=>b.onclick=()=>pick(+b.dataset.i));document.querySelectorAll("[data-u]").forEach(b=>b.onclick=()=>pwr(b.dataset.u));$("#nx").onclick=nxt}
 function showExam(){
+ G.examVisited[G.i]=true;
  const q=G.qs[G.i],selected=G.examAnswers[G.i],marked=G.examReview[G.i];
- const typeLabels={multiple:"Multiple choice",truefalse:"True or false",short:"Short answer"};
- const answerControl=q.type==="multiple"
-  ?`<div class="exam-options" role="group" aria-label="Answer choices">${q.o.map((o,i)=>`<button type="button" class="exam-option ${selected===i?"selected":""}" aria-pressed="${selected===i}" onclick="answerExam(${i})"><b>${"ABCD"[i]}</b><span>${esc(o.t)}</span></button>`).join("")}</div>`
-  :q.type==="truefalse"
-   ?`<fieldset class="exam-options" aria-label="Choose true or false" style="border:0;padding:0;margin:0">${[true,false].map(value=>`<label class="exam-option ${selected===value?"selected":""}"><input type="radio" name="exam-answer-${G.i}" value="${value}" ${selected===value?"checked":""} onchange="answerExam(${value})"><b>${value?"T":"F"}</b><span>${value?"True":"False"}</span></label>`).join("")}</fieldset>`
-   :`<label class="exam-short-label" for="exam-short-answer">Your answer</label><textarea class="exam-short-answer" id="exam-short-answer" rows="4" aria-describedby="exam-short-hint" oninput="updateShortAnswer(this.value)">${esc(typeof selected==="string"?selected:"")}</textarea><p class="exam-short-hint" id="exam-short-hint">Enter a concise answer. Capitalization and punctuation do not matter.</p>`;
+ const answerControl=`<div class="exam-options" role="group" aria-label="Multiple-choice answers">${q.o.map((o,i)=>`<button type="button" class="exam-option ${selected===i?"selected":""}" aria-pressed="${selected===i}" onclick="answerExam(${i})"><b>${"ABCD"[i]}</b><span>${esc(o.t)}</span></button>`).join("")}</div>`;
  app.innerHTML=`<div class="exam-shell">
   <header class="exam-header">
    <div class="exam-identity"><div><span>Data Structures &amp; Algorithms</span><strong>ONLINE EXAM</strong></div></div>
-   <div class="exam-header-actions"><div class="exam-clock" id="exam-clock"><span>TIME REMAINING</span><strong id="exam-timer" role="timer" aria-live="off"></strong></div><button class="exam-btn" onclick="exitExam()">Exit exam</button></div>
+   <div class="exam-header-actions"><div class="exam-clock" id="exam-clock"><span>TIME REMAINING</span><strong id="exam-timer" role="timer" aria-live="off"></strong></div><button class="exam-btn" onclick="toggleExamCalculator()">${G.examCalculatorOpen?"Hide calculator":"Calculator"}</button><button class="exam-btn" onclick="exitExam()">Exit exam</button></div>
   </header>
-  <div class="exam-session-meta"><span>Timed assessment · ${G.qs.length} questions</span><span>Your response is private until submission</span></div>
+  <div class="exam-session-meta"><span>Timed quiz · ${G.qs.length} questions · ${G.qs.reduce((sum,question)=>sum+question.marks,0)} total marks</span><span>Your response is private until submission</span></div>
   <div class="exam-workspace">
    <section class="exam-paper" aria-labelledby="exam-question">
-    <div class="exam-paper-head"><span>Question ${G.i+1} of ${G.qs.length} · ${typeLabels[q.type]}</span><span>${DF[q.d]} · 1 mark</span></div>
+    <div class="exam-paper-head"><span><span class="exam-section-label">Section ${q.section}</span> · Question ${G.i+1} of ${G.qs.length} · Multiple choice</span><span>${DF[q.d]} · ${q.marks} ${q.marks===1?"mark":"marks"}</span></div>
     <h1 class="exam-question" id="exam-question">${esc(q.q)}</h1>
     ${answerControl}
     <div class="exam-actions"><button class="exam-btn" onclick="moveExam(-1)" ${G.i===0?"disabled":""}>Previous</button><button class="exam-btn ${marked?"marked":""}" onclick="toggleExamReview()">${marked?"Marked for review":"Mark for review"}</button><button class="exam-btn primary" onclick="moveExam(1)" ${G.i===G.qs.length-1?"disabled":""}>Next question</button></div>
    </section>
    <aside class="exam-sidebar" aria-label="Exam controls">
-    <section class="exam-side-card"><h2>Question paper</h2><p>Select a number to move between questions.</p><div class="exam-palette">${G.qs.map((_,i)=>`<button type="button" class="exam-palette-item ${hasExamAnswer(G.examAnswers[i])?"answered":""} ${G.examReview[i]?"review":""} ${i===G.i?"current":""}" aria-label="Question ${i+1}, ${hasExamAnswer(G.examAnswers[i])?"answered":"not answered"}${G.examReview[i]?", marked for review":""}" aria-current="${i===G.i?"step":"false"}" onclick="openExamQuestion(${i})">${i+1}</button>`).join("")}</div><div class="exam-legend"><span><i class="legend-answered"></i>Answered</span><span><i class="legend-review"></i>Review</span><span><i></i>Not answered</span></div></section>
+    <section class="exam-side-card"><h2>Question paper</h2><p>Select a number to move between questions.</p><div class="exam-palette">${G.qs.map((question,i)=>{const answered=hasExamAnswer(G.examAnswers[i]),review=G.examReview[i],viewed=G.examVisited[i],sectionStart=i===0||G.qs[i-1].section!==question.section;return`${sectionStart?`<span class="exam-palette-section">Section ${question.section}</span>`:""}<button type="button" class="exam-palette-item ${answered?"answered":viewed?"unanswered":""} ${review?"review":""} ${i===G.i?"current":""}" aria-label="Section ${question.section}, question ${i+1}, ${answered?"answered":viewed?"not answered":"not viewed"}${review?", marked for review":""}" aria-current="${i===G.i?"step":"false"}" onclick="openExamQuestion(${i})">${i+1}</button>`}).join("")}</div><div class="exam-legend"><span><i class="legend-answered"></i>Answered</span><span><i class="legend-review"></i>Review</span><span><i class="legend-unanswered"></i>Not answered</span><span><i></i>Not viewed</span></div></section>
+    ${G.examCalculatorOpen?`<section class="exam-calculator" aria-label="Exam calculator"><h2>Calculator</h2><input class="exam-calculator-display" id="exam-calculator-display" value="${esc(G.calcValue)}" aria-label="Calculator display" readonly><div class="exam-calculator-keys">${[["C","clear"],["⌫","back"],["%","percent"],["÷","divide"],["7","7"],["8","8"],["9","9"],["×","multiply"],["4","4"],["5","5"],["6","6"],["−","subtract"],["1","1"],["2","2"],["3","3"],["+","add"],["±","sign"],["0","0"],[".","decimal"],["=","equals"]].map(([label,action])=>`<button type="button" onclick="calculatorInput('${action}')">${label}</button>`).join("")}</div></section>`:""}
     <div class="exam-note"><strong>Instructions</strong>You may revise responses until submission. Correct answers and explanations appear after you submit. Unanswered questions are marked incorrect; the exam submits automatically when time expires.</div>
     <button class="exam-submit" onclick="confirmExamSubmit()">Submit exam</button>
    </aside>
@@ -372,22 +383,44 @@ function showExam(){
  </div>`;
  hud()
 }
+function toggleExamCalculator(){if(!G||G.m!=="exam"||G.done===2)return;G.examCalculatorOpen=!G.examCalculatorOpen;showExam()}
+function calculatorInput(action){
+ if(!G||G.m!=="exam"||G.done===2)return;
+ const display=$("#exam-calculator-display");let value=Number(G.calcValue);
+ if(action==="clear"){G.calcValue="0";G.calcStored=null;G.calcOperator=null;G.calcNewInput=true}
+ else if(action==="back"){G.calcValue=G.calcNewInput?"0":G.calcValue.slice(0,-1)||"0"}
+ else if(action==="percent"){G.calcValue=String(value/100);G.calcNewInput=true}
+ else if(action==="sign"){G.calcValue=String(-value)}
+ else if(action==="decimal"){if(G.calcNewInput){G.calcValue="0.";G.calcNewInput=false}else if(!G.calcValue.includes("."))G.calcValue+="."}
+ else if(["add","subtract","multiply","divide"].includes(action)){
+  if(G.calcStored!==null&&G.calcOperator&&!G.calcNewInput)calculatorEvaluate();
+  G.calcStored=Number(G.calcValue);G.calcOperator=action;G.calcNewInput=true
+ }else if(action==="equals"){calculatorEvaluate()}
+ else if(/^\d$/.test(action)){G.calcValue=G.calcNewInput?action:(G.calcValue==="0"?action:G.calcValue+action);G.calcNewInput=false}
+ if(display)display.value=G.calcValue
+}
+function calculatorEvaluate(){
+ if(G.calcStored===null||!G.calcOperator)return;
+ const left=G.calcStored,right=Number(G.calcValue);let result;
+ if(G.calcOperator==="add")result=left+right;
+ else if(G.calcOperator==="subtract")result=left-right;
+ else if(G.calcOperator==="multiply")result=left*right;
+ else result=right===0?NaN:left/right;
+ G.calcValue=Number.isFinite(result)?String(Number(result.toFixed(10))):"Error";G.calcStored=null;G.calcOperator=null;G.calcNewInput=true
+}
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
 function answerExam(answer){
  if(!G||G.m!=="exam"||G.done===2)return;
  const q=G.qs[G.i];
- if(q.type==="multiple"&&(!Number.isInteger(answer)||answer<0||answer>=q.o.length))return;
- if(q.type==="truefalse"&&typeof answer!=="boolean")return;
- if(q.type==="short")return;
+ if(!Number.isInteger(answer)||answer<0||answer>=q.o.length)return;
  G.examAnswers[G.i]=answer;showExam();
- if(q.type==="multiple")document.querySelectorAll(".exam-option")[answer].focus();
- else if(q.type==="truefalse"){const radio=document.querySelector(`input[name="exam-answer-${G.i}"][value="${answer}"]`);if(radio)radio.focus()}
+ document.querySelectorAll(".exam-option")[answer].focus()
 }
 function openExamQuestion(i){if(!G||G.m!=="exam"||G.done===2||i<0||i>=G.qs.length)return;G.i=i;showExam()}
 function moveExam(delta){if(!G||G.m!=="exam"||G.done===2)return;const next=G.i+delta;if(next>=0&&next<G.qs.length){G.i=next;showExam()}}
 function toggleExamReview(){if(!G||G.m!=="exam"||G.done===2)return;G.examReview[G.i]=!G.examReview[G.i];showExam()}
 function confirmExamSubmit(){if(!G||G.m!=="exam"||G.done===2)return;const unanswered=G.examAnswers.filter(a=>!hasExamAnswer(a)).length;if(!confirm(`Submit your exam? ${unanswered?`${unanswered} question(s) are unanswered.`:"You cannot change answers after submission."}`))return;submitExam(false)}
-function submitExam(timedOut){if(!G||G.m!=="exam"||G.done===2)return;G.examTimedOut=timedOut;G.attempted=G.examAnswers.filter(hasExamAnswer).length;G.ans=G.qs.length;G.cor=G.qs.reduce((total,question,i)=>total+(isExamCorrect(question,G.examAnswers[i])?1:0),0);G.sc=G.cor*10;G.xp=G.sc;P.ans+=G.attempted;P.cor+=G.cor;end()}
+function submitExam(timedOut){if(!G||G.m!=="exam"||G.done===2)return;G.examTimedOut=timedOut;G.attempted=G.examAnswers.filter(hasExamAnswer).length;G.ans=G.qs.length;G.cor=G.qs.reduce((total,question,i)=>total+(isExamCorrect(question,G.examAnswers[i])?1:0),0);G.examMaxMarks=G.qs.reduce((total,question)=>total+question.marks,0);G.examScore=G.qs.reduce((total,question,i)=>total+(isExamCorrect(question,G.examAnswers[i])?question.marks:0),0);G.sc=G.examScore;G.xp=G.examScore*10;P.ans+=G.attempted;P.cor+=G.cor;end()}
 function exitExam(){if(confirm("Exit the exam? Your current answers will be discarded."))go("arena")}
 function pwr(u){if(G.done||!G.pu[u])return;const q=G.qs[G.i];G.pu[u]--;
  if(u==="f"){let k=0;sh([...q.o.keys()].filter(i=>!q.o[i].c)).slice(0,2).forEach(i=>{document.querySelectorAll(".op")[i].classList.add("gone");document.querySelectorAll(".op")[i].disabled=true})}
@@ -406,18 +439,17 @@ function pick(i){if(G.done)return;const q=G.qs[G.i],ops=document.querySelectorAl
  hud();const last=G.i>=G.qs.length-1;$("#nx").style.display="inline-block";$("#nx").textContent=last?"Finish":"Next →";$("#nx").focus();
  G.over=(G.m==="survival"&&!ok)||(G.m==="boss"&&(G.bh<=0||G.hp<=0))}
 function nxt(){if(G.over||G.i>=G.qs.length-1)return end();G.i++;show()}
-function end(){if(G.done===2)return;G.done=2;clearInterval(G.iv);const g=G,acc=g.ans?g.cor/g.ans:0,won=g.m==="boss"?g.bh<=0:acc>=.5;
+function end(){if(G.done===2)return;G.done=2;clearInterval(G.iv);const g=G,acc=g.m==="exam"?(g.examMaxMarks?g.examScore/g.examMaxMarks:0):(g.ans?g.cor/g.ans:0),won=g.m==="boss"?g.bh<=0:acc>=.5;
  const bonus=g.m==="daily"?50:0,bx=g.m==="boss"&&won?100:0,xp=g.xp+bonus+bx+(g.cor===g.ans&&g.ans>=5?30:0);P.xp+=xp;P.played++;P.coins+=Math.round(xp/5);
  if(g.m!=="daily")P.rt=Math.max(0,P.rt+Math.round((acc-.5)*40)+(g.m==="boss"&&won?30:0));
  const A=[];const add=k=>{if(!P.ach.includes(k)){P.ach.push(k);A.push(AC.find(a=>a[0]===k)[1])}};
  add("first");if(g.ans>=5&&g.cor===g.ans)add("perf");if(g.mc>=5)add("cmb");if(g.m==="boss"&&won){add("boss");P.boss++}if(g.m==="survival"&&g.cor>=10)add("surv");if(P.streak>=3)add("str");if(lvl().l>=5)add("lv5");
  save();won?sfx.win():sfx.lose();
  if(g.m==="exam"){
-  const typeLabels={multiple:"Multiple choice",truefalse:"True or false",short:"Short answer"};
   const review=g.qs.map((question,i)=>{
    const answer=g.examAnswers[i],answered=hasExamAnswer(answer),correct=isExamCorrect(question,answer),status=correct?"Correct":answered?"Incorrect":"Unanswered";
    return`<article class="exam-review-item ${correct?"correct":answered?"incorrect":"unanswered"}">
-    <div class="exam-review-head"><span>Question ${i+1} · ${typeLabels[question.type]}</span><span class="exam-review-status">${status}</span></div>
+    <div class="exam-review-head"><span>Section ${question.section} · Question ${i+1} · Multiple choice · ${question.marks} ${question.marks===1?"mark":"marks"}</span><span class="exam-review-status">${status}</span></div>
     <h2>${esc(question.q)}</h2>
     <dl class="exam-review-answers"><div class="exam-review-answer"><dt>Your answer</dt><dd>${esc(examAnswerText(question,answer))}</dd></div><div class="exam-review-answer"><dt>Correct answer</dt><dd>${esc(question.answerText)}</dd></div></dl>
     ${correct?"":`<p class="exam-review-explanation"><strong>Explanation:</strong> ${esc(question.explanation)}</p>`}
@@ -426,8 +458,8 @@ function end(){if(G.done===2)return;G.done=2;clearInterval(G.iv);const g=G,acc=g
   app.innerHTML=`<section class="exam-result" aria-labelledby="exam-result-title" aria-live="polite">
    <span class="exam-kicker">EXAM RESULTS</span><h1 id="exam-result-title">Submission complete</h1>
    <p>${g.examTimedOut?"Time expired and your exam was submitted automatically.":"Your answers have been submitted."}</p>
-   <div class="exam-result-stats"><div class="exam-result-stat"><strong>${g.cor}/${g.ans}</strong><span>Total score (marks)</span></div><div class="exam-result-stat"><strong>${Math.round(acc*100)}%</strong><span>Percentage</span></div><div class="exam-result-stat"><strong>${g.attempted}/${g.ans}</strong><span>Answered</span></div></div>
-   <p>${g.ans-g.attempted} unanswered. Each question is worth 1 mark.</p>
+   <div class="exam-result-stats"><div class="exam-result-stat"><strong>${g.examScore}/${g.examMaxMarks}</strong><span>Marks earned</span></div><div class="exam-result-stat"><strong>${Math.round(acc*100)}%</strong><span>Percentage</span></div><div class="exam-result-stat"><strong>${g.attempted}/${g.ans}</strong><span>Answered</span></div></div>
+   <p>${g.ans-g.attempted} unanswered. Marks are awarded according to each section's configured value per question.</p>
    <h2>Question-by-question review</h2><p>Correct answers and explanations are shown only after submission.</p>
    <div class="exam-review-list">${review}</div>
    <div class="exam-result-actions"><button class="exam-btn" onclick="go('arena')">Back to exam setup</button><button class="exam-btn primary" onclick="go('home')">Return home</button></div>
